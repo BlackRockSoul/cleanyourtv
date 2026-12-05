@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airplay_status">AirPlay · %1$s</string>
+    <string name="airplay_off">Off</string>
+    <string name="airplay_ready">Ready</string>
+    <string name="airplay_connected">Connected</string>
+    <string name="airplay_starting">Starting…</string>
+    <string name="airplay_error">Error</string>
+    <string name="airplay_turn_on">Turn on AirPlay</string>
+    <string name="airplay_turn_off">Turn off AirPlay</string>
+    <string name="airplay_open_settings">Open AirPlay settings</string>
+</resources>
